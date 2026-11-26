@@ -1,0 +1,23 @@
+{
+  "name": "Insurance Golden Raja Joseph Madurai",
+  "short_name": "Golden Raja LIC",
+  "description": "LIC insurance advisor in Madurai \u2013 A. Golden Raja Joseph",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fc",
+  "theme_color": "#0b3d91",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

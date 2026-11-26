@@ -1,0 +1,34 @@
+SEO SETUP GUIDE – https://www.insurancegoldenrajajosephmadurai.in/
+=====================================================================
+1. UPLOAD
+   Upload the whole folder to your hosting so that index.html is at the root of the domain.
+   (.htaccess forces https + www on Apache/LiteSpeed hosts; other hosts ignore it.)
+
+2. GOOGLE SEARCH CONSOLE (free) – search.google.com/search-console
+   - Add property -> "URL prefix" -> https://www.insurancegoldenrajajosephmadurai.in/
+   - Choose the HTML-tag verification, copy the content="..." code, and paste it into the
+     commented  <meta name="google-site-verification" ...>  line in the <head> of index.html
+     (remove the <!-- --> around it), upload, then click Verify.
+   - Sitemaps -> add:  sitemap.xml
+   - URL Inspection -> paste the home URL -> "Request indexing". Repeat for plans.html and the 5 plans/ pages.
+
+3. BING WEBMASTER TOOLS (free) – bing.com/webmasters  -> import from Search Console, submit sitemap.xml.
+
+4. GOOGLE BUSINESS PROFILE (most important for "LIC agent in Madurai" searches)
+   - Create a profile: name "A. Golden Raja Joseph – LIC Insurance Advisor", category "Insurance agency" / "Life insurance agency".
+   - Use the SAME name, address (No: 5/247-D, Tamil Annai Nagar, Uthangudi Post, Madurai - 625 107) and phone 86673 06989 as on the website.
+   - Add the website URL, photos (awards, office), and ask happy clients for genuine Google reviews.
+
+5. KEEP IT CONSISTENT
+   - Use the same name / phone / address on Facebook, Instagram, LIC pages, WhatsApp Business and directories (Justdial, Sulekha).
+   - Put the website link in the Facebook and Instagram bios.
+
+6. TEST
+   - search.google.com/test/rich-results  -> test the home page (FAQ + business data) and a plans/ page.
+   - pagespeed.web.dev -> check speed.
+   - Facebook Sharing Debugger / WhatsApp: share the link to see the preview image (assets/img/og-image.jpg).
+
+7. WHEN YOU CHANGE THINGS
+   - Changed a plan page? Update the <lastmod> date in sitemap.xml.
+   - Add genuine content regularly (e.g. a short note on each new LIC plan) – fresh, useful content helps rankings.
+   - Do not add fake reviews or star ratings; Google can penalise them.

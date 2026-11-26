@@ -7,7 +7,7 @@
   /* mobile nav */
   const burger = $(".burger"), nav = $("nav");
   if (burger) {
-    burger.addEventListener("click", () => nav.classList.toggle("open"));
+    burger.addEventListener("click", () => { const o = nav.classList.toggle("open"); burger.setAttribute("aria-expanded", o); });
     $$("nav a").forEach(a => a.addEventListener("click", () => nav.classList.remove("open")));
   }
 
@@ -40,7 +40,7 @@
     <article class="card plan reveal ${p.isNew && p.cat === "new" ? "featured-new" : ""}">
       ${p.isNew ? '<span class="newbadge">NEW</span>' : ""}
       <div class="top"><span class="tag">${esc(p.tag)}</span><span class="pno">Plan No. ${esc(p.no)}</span></div>
-      <h3>${esc(p.name)}</h3>
+      <h3>${p.page ? `<a href="${p.page}" title="LIC ${esc(p.name)} – full details, eligibility &amp; FAQs">${esc(p.name)}</a>` : esc(p.name)}</h3>
       <p>${esc(p.tagline)}</p>
       <ul>${p.points.slice(0, 3).map(x => `<li>${esc(x)}</li>`).join("")}</ul>
       <div class="acts">
@@ -66,6 +66,7 @@
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px">
         <a class="btn btn-wa" target="_blank" rel="noopener" href="${waLink(`Hello Mr. Golden Raja, please share the premium and full details of LIC ${p.name} (Plan ${p.no}).`)}">Get a quote on WhatsApp</a>
         <a class="btn btn-outline" href="tel:+91${WA.slice(2)}">Call now</a>
+        ${p.page ? `<a class="btn btn-outline" href="${p.page}">Full plan page</a>` : ""}
       </div>
       <p class="note">Features are a summary for information only. Benefits, eligibility and premiums are governed by the official LIC policy document and prospectus — please read them carefully. Plan availability may change.</p>`;
     modal.classList.add("open");

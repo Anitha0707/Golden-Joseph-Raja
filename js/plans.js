@@ -13,7 +13,7 @@ const PLAN_CATEGORIES = [
 
 const PLANS = [
   /* ---------- NEW LAUNCHES 2026 ---------- */
-  { id: "bima-platinum", name: "Bima Platinum", no: "770", cat: "new", featured: true, isNew: true,
+  { id: "bima-platinum", page: "plans/lic-bima-platinum.html", name: "Bima Platinum", no: "770", cat: "new", featured: true, isNew: true,
     tag: "Savings + Protection",
     tagline: "Guaranteed additions, a booster payout and regular income — launched on LIC's 70th anniversary.",
     points: [
@@ -25,7 +25,7 @@ const PLANS = [
     ],
     facts: { "Entry age": "30 days – 55 yrs (varies by PPT)", "Premium paying term": "7, 10, 12, 15 or 18 yrs", "Min. basic sum assured": "₹3,00,000", "On sale from": "7 Sept 2026" } },
 
-  { id: "jeevan-raksha", name: "Jeevan Raksha", no: "894", cat: "new", featured: true, isNew: true,
+  { id: "jeevan-raksha", page: "plans/lic-jeevan-raksha.html", name: "Jeevan Raksha", no: "894", cat: "new", featured: true, isNew: true,
     tag: "Pure Protection",
     tagline: "A simple, affordable term plan that secures your family's future.",
     points: [
@@ -36,7 +36,7 @@ const PLANS = [
     ],
     facts: { "Entry age": "18 – 45 yrs", "Maturity age": "33 – 60 yrs", "Sum assured": "₹5 lakh – ₹24 lakh", "On sale from": "7 Sept 2026" } },
 
-  { id: "jeevan-dhara-2", name: "New Jeevan Dhara-II", no: "892", cat: "new", featured: true, isNew: true,
+  { id: "jeevan-dhara-2", page: "plans/lic-new-jeevan-dhara-2.html", name: "New Jeevan Dhara-II", no: "892", cat: "new", featured: true, isNew: true,
     tag: "Retirement Income",
     tagline: "A deferred annuity that turns today's savings into guaranteed lifelong income.",
     points: [
@@ -48,7 +48,7 @@ const PLANS = [
     ],
     facts: { "Entry age": "18 – 65/70 yrs (option based)", "Min. vesting age": "30 yrs", "Premium": "Single / Regular", "Launched": "19 Oct 2026" } },
 
-  { id: "health-shield", name: "Health Shield", no: "907", cat: "new", featured: true, isNew: true,
+  { id: "health-shield", page: "plans/lic-health-shield.html", name: "Health Shield", no: "907", cat: "new", featured: true, isNew: true,
     tag: "Health Cover",
     tagline: "Fixed-benefit health plan with hospital cash, surgery and day-care payouts — premiums guaranteed for 15 years.",
     points: [
@@ -60,13 +60,13 @@ const PLANS = [
     ],
     facts: { "Entry age": "18 – 65 yrs (children 90 days – 20 yrs)", "Policy term": "15 yrs", "Daily benefit": "₹2,500 – ₹10,000", "Launched": "19 Oct 2026" } },
 
-  { id: "cancer-cover-new", name: "New Cancer Cover", no: "908", cat: "new", featured: true, isNew: true,
+  { id: "cancer-cover-new", page: "plans/lic-new-cancer-cover.html", name: "New Cancer Cover", no: "908", cat: "new", featured: true, isNew: true,
     tag: "Cancer Protection",
     tagline: "A fixed lump-sum on cancer diagnosis — regardless of the actual treatment bill.",
     points: [
       "Early-stage cancer: 25% of the applicable sum assured",
       "Major-stage cancer: 100% of the applicable sum assured",
-      "Monthly income of 1% of sum assured for 10 years in a major-stage claim",
+      "Major-stage claims also include a monthly income of 1% of sum assured for 10 years (subject to policy terms)",
       "Level or increasing sum assured option",
       "Premium waiver after an eligible cancer diagnosis"
     ],
